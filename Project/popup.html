@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Agentic Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h2>AI Assistant</h2>
+  </div>
+
+  <div class="section">
+    <label for="apiKey">OpenAI API Key (Stored Locally):</label>
+    <input type="password" id="apiKey" placeholder="sk-proj-...">
+    <button id="saveKeyBtn" class="secondary-btn">Save Key</button>
+  </div>
+
+  <div class="section">
+    <h3>Module 1: Form Filling</h3>
+    <button id="fillFormBtn" class="primary-btn">Auto-Fill Page Forms</button>
+  </div>
+
+  <div class="section">
+    <h3>Module 3: Summarization</h3>
+    <button id="summarizeBtn" class="primary-btn">Summarize This Page</button>
+  </div>
+
+  <div id="status">Ready</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
